@@ -19,7 +19,7 @@
     <xpath>Defs/ThingDef[defName="VIEHAR_Apparel_Rags"]</xpath>
     <value>
       <equippedStatOffsets>
-        <SlaveSuppressionOffset>0.05</SlaveSuppressionOffset>
+        <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">0.05</SlaveSuppressionOffset>
       </equippedStatOffsets>
     </value>
   </Operation>

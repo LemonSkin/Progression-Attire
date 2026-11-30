@@ -19,7 +19,7 @@
     <xpath>Defs/ThingDef[defName="VIEHAR_Apparel_Beads"]</xpath>
     <value>
       <equippedStatOffsets>
-        <CertaintyLossFactor>-0.05</CertaintyLossFactor>
+        <CertaintyLossFactor MayRequire="Ludeon.RimWorld.Ideology">-0.05</CertaintyLossFactor>
       </equippedStatOffsets>
     </value>
   </Operation>
@@ -62,7 +62,7 @@
     <xpath>Defs/ThingDef[defName="VIEHAR_Apparel_BishopHat"]</xpath>
     <value>
       <equippedStatOffsets>
-        <ConversionPower>0.05</ConversionPower>
+        <ConversionPower MayRequire="Ludeon.RimWorld.Ideology">0.05</ConversionPower>
       </equippedStatOffsets>
     </value>
   </Operation>
@@ -123,7 +123,7 @@
     <value>
       <equippedStatOffsets>
         <SocialImpact>0.05</SocialImpact>
-        <SlaveSuppressionOffset>-0.05</SlaveSuppressionOffset>
+        <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.05</SlaveSuppressionOffset>
       </equippedStatOffsets>
     </value>
   </Operation>
@@ -215,7 +215,7 @@
     <xpath>Defs/ThingDef[defName="VIEHAR_Apparel_DeerSkull"]</xpath>
     <value>
       <equippedStatOffsets>
-        <SuppressionPower>0.05</SuppressionPower>
+        <SuppressionPower MayRequire="Ludeon.RimWorld.Ideology">0.05</SuppressionPower>
       </equippedStatOffsets>
     </value>
   </Operation>
@@ -253,7 +253,7 @@
     <value>
       <equippedStatOffsets>
         <SocialImpact>0.05</SocialImpact>
-        <SlaveSuppressionOffset>-0.05</SlaveSuppressionOffset>
+        <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.05</SlaveSuppressionOffset>
       </equippedStatOffsets>
     </value>
   </Operation>
@@ -301,7 +301,7 @@
     <xpath>Defs/ThingDef[defName="VIEHAR_Apparel_Headbag"]</xpath>
     <value>
       <equippedStatOffsets>
-        <SlaveSuppressionOffset>0.1</SlaveSuppressionOffset>
+        <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">0.1</SlaveSuppressionOffset>
       </equippedStatOffsets>
     </value>
   </Operation>
@@ -403,7 +403,7 @@
     <xpath>Defs/ThingDef[defName="VIEHAR_Apparel_HorseMask"]</xpath>
     <value>
       <equippedStatOffsets>
-        <SlaveSuppressionOffset>0.1</SlaveSuppressionOffset>
+        <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">0.1</SlaveSuppressionOffset>
       </equippedStatOffsets>
     </value>
   </Operation>
@@ -457,7 +457,7 @@
     <xpath>Defs/ThingDef[defName="VIEHAR_Apparel_MilitaryCap"]</xpath>
     <value>
       <equippedStatOffsets>
-        <SuppressionPower>0.1</SuppressionPower>
+        <SuppressionPower MayRequire="Ludeon.RimWorld.Ideology">0.1</SuppressionPower>
       </equippedStatOffsets>
     </value>
   </Operation>
@@ -497,7 +497,7 @@
     <xpath>Defs/ThingDef[defName="VIEHAR_Apparel_Skullcap"]</xpath>
     <value>
       <equippedStatOffsets>
-        <CertaintyLossFactor>-0.05</CertaintyLossFactor>
+        <CertaintyLossFactor MayRequire="Ludeon.RimWorld.Ideology">-0.05</CertaintyLossFactor>
       </equippedStatOffsets>
     </value>
   </Operation>
@@ -545,7 +545,7 @@
     <xpath>Defs/ThingDef[defName="VIEHAR_Apparel_SpikedSkullcap"]</xpath>
     <value>
       <equippedStatOffsets>
-        <SuppressionPower>0.15</SuppressionPower>
+        <SuppressionPower MayRequire="Ludeon.RimWorld.Ideology">0.15</SuppressionPower>
       </equippedStatOffsets>
     </value>
   </Operation>
